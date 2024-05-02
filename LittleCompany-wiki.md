@@ -99,3 +99,88 @@ Nothing, they're harmless.
 - **Smaller**: WIP
 - **Larger**: WIP
 - **Shrunken to death**: WIP
+
+### Centipede ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### Coilhead ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: Teleports in front of another player and increases its size back to the one it had when the death shrink was triggered.
+
+### EyelessDog ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### ForestGiant ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### GhostGirl ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### HoarderBug ###
+- **Smaller**: WIP
+- **Larger**: Able to grab the player and treat them as an item. Likelyness of a bug going for players can be set using the config option [Enemies] HoardingBugBehaviour.
+- **Shrunken to death**: WIP
+
+### Jester ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### ManticoilBird ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### Masked ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### Nutcracker ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### Puffer ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### Robot ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: Spawns a burning toy robot that deals massive periodical damage while being held. Soul-binds the player initiating the death-shrink to it and deals small damage once a bound player moves too far away. Soul-binds any player that holds it till round end.
+
+### Slime ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: Spawns 5 smaller slimes with increased speed. Those can be shrunken to death without any drawbacks.
+
+### Spider ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: Fills the area around the death location with spider webs.
+
+### Thumper ###
+- **Smaller**: WIP
+- **Larger**: Up to the config option [Enemies] ThumperBehaviour, the thumper can kill the player with one bite, or send them flying in the direction it is looking.
+- **Shrunken to death**: Creates a resistant quicksand at death location.
+
+### Worm ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: Spawns a gold bar item at death location, while mirroring direction and scaling and flying back to its emerge point. Additionally spawns another worm near the player.
+
+### TulipSnake ###
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
