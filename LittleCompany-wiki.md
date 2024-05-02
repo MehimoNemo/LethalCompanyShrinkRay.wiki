@@ -20,6 +20,7 @@ This wiki contains the following content:
 
 # Shrink Ray
 ![ShrinkRay.png](https://github.com/MehimoNemo/LethalCompanyShrinkRay/blob/main/Wiki/Images/ShrinkRay.png)
+## Description
 A powerful, futuristic gun that offers the ability to modify the size of other players, objects and creatures! The company provides this tool for a tremendous price, that only the best assets can afford!
 
 ## Targeting
@@ -41,3 +42,60 @@ This item is mainly aimed for Singleplayer games, while also giving players a ch
 Potions have a configurable value. Once consumed they become an "Empty Glass" item with a fixed value of 5.
 
 Their spawn rate aswell as their size price can be fully configured.
+
+
+# Modifications
+There are currently two modifications coming with this mod: Shrinking & Enlarging. 
+Their effect varies and depends on the target. 
+The following insane objects can be modified: 
+
+## Player
+Shrinking a player affects their speed and jump height in a position way. On the other side shrunken players are heavier affected by the weight of held items, slowing them down quicker than normal sized players.
+
+Enlarging a player is purely visual in the current version. Effects will be added later, likely being the opposite of the shrunken ones.
+
+Additionally, any players that are smaller than yourself **can be grabbed** and thrown! The larger the size difference between holder and grabbed player, the further the player can be thrown.
+
+Shrunken players are unable to open the storage cabin doors, as they're too heavy.
+
+## Items
+Scaling items affects their weight and scrap. Enlarging them increases weight and value, while shrinking does the opposite. 
+
+The effects for enlarging them get applied over time, as an attempt to minimize the strategy of enlarging them in front of the sell counter. A wireframe effect will show the expected outcome.
+
+_This feature can be disabled by setting [Sizing] ItemSizeStepChange to 0._
+
+## Enemies
+The effects of scaling enemies vary and depend on their species. There are three possible effects taking place: 
+- Behaviour when smaller than the player
+- Behaviour when larger than the player
+- Shrunken to death
+The following list contains a description of each enemy among with their effects. 
+
+### BaboonHawk
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
+
+### Bees
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: A lightning strike will happen at death location.
+
+### Bees (Harmless)
+Nothing, they're harmless.
+
+### Bracken
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: A dark orb will spawn and steadily increase in size, damaging everything inside of it.
+
+### Butler
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: Spawns 3 butler bees to deal with.
+
+### ButlerBees
+- **Smaller**: WIP
+- **Larger**: WIP
+- **Shrunken to death**: WIP
