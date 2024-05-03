@@ -3,4 +3,8 @@ This item is mainly aimed for Singleplayer games, while also giving players a ch
 
 Potions have a configurable value. Once consumed they become an "Empty Glass" item with a fixed value of 5.
 
-Their spawn rate aswell as their size price can be fully configured.
+Their spawn rate aswell as their size price can be fully configured by the config options:
+- `Potions` ShrinkPotionShopPrice
+- `Potions` ShrinkPotionScrapRarity
+- `Potions` EnlargePotionStorePrice
+- `Potions` EnlargePotionScrapRarity
