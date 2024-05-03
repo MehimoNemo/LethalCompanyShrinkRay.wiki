@@ -4,6 +4,7 @@ The following ingame objects can be modified:
 
 ## Player
 Shrinking a player affects their speed and jump height in a position way. On the other side shrunken players are heavier affected by the weight of held items, slowing them down quicker than normal sized players.
+
 All effects can be adjusted by the config options
 - `Shrunken` MovementSpeedMultiplier
 - `Shrunken` JumpHeightMultiplier
@@ -11,9 +12,16 @@ All effects can be adjusted by the config options
 
 Enlarging a player is purely visual in the current version. Effects will be added later, likely being the opposite of the shrunken ones.
 
-Additionally, any players that are smaller than yourself **can be grabbed** and thrown! The larger the size difference between holder and grabbed player, the further the player can be thrown.
+Additionally, any players that are smaller than yourself **can be grabbed**, thrown and sold to the company! The larger the size difference between holder and grabbed player, the further the player can be thrown.
 
-Shrunken players are unable to open the storage cabin doors, as they're too heavy.
+Throwing can be disabled by setting the config option `Interactions` ThrowablePlayers to false.
+Selling can be disabled by setting the config option `Interactions` SellablePlayers to false.
+
+Shrunken players are unable to open the storage cabin doors, as they're too heavy. Set `Shrunken` CantOpenStorageCloset to false in the config, to disable this feature.
+
+With `Interactions` JumpOnShrunkenPlayers enabled, larger players cause a Goomba-like animation when jumping on smaller players.
+
+Another major feature for players below normal size is the ability to **use vents** to travel between them!
 
 ## Items
 Scaling items affects their weight and scrap. Enlarging them increases weight and value, while shrinking does the opposite. 
