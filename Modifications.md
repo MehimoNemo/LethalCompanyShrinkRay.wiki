@@ -3,12 +3,13 @@ Their effects vary and depend on the target.
 The following ingame objects can be modified: 
 
 ## Player
-Shrinking a player affects their speed and jump height in a position way. On the other side shrunken players are heavier affected by the weight of held items, slowing them down quicker than normal sized players.
+Shrinking a player affects their speed and jump height in a position way. On the other side shrunken players are heavier affected by the weight of held items, slowing them down quicker than normal sized players. The voice of smaller players is high-pitched (like chipmunks), while players larger than you have a darker voice.
 
 All effects can be adjusted by the config options
 - `Shrunken` MovementSpeedMultiplier
 - `Shrunken` JumpHeightMultiplier
 - `Shrunken` WeightMultiplier
+- `Shrunken` PitchDistortionIntensity
 
 Enlarging a player is purely visual in the current version. Effects will be added later, likely being the opposite of the shrunken ones.
 
