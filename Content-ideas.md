@@ -9,7 +9,7 @@
 - Nutcracker: WIP
 - Eyeless Dog: WIP
 
-# Enemy behaviour ideas (enemy large than player)
+# Enemy behaviour ideas (enemy larger than player)
 - Earth worm: LessTargeted
 - Nutcracker: GunSteal
 - Quicksand: WalkOver | Slower
