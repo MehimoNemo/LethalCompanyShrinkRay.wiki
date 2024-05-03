@@ -9,15 +9,13 @@
 - Nutcracker: WIP
 - Eyeless Dog: WIP
 
-# Enemy behaviour ideas (when larger)
+# Enemy behaviour ideas (enemy large than player)
 - Earth worm: LessTargeted
 - Nutcracker: GunSteal
 - Quicksand: WalkOver | Slower
 - Giant: ElephantAndMouse *(fear shrunken players)*
 - Coilhead: LikelyOverseen
 - Snare Flea: UnableToMove
-- Turret: AllowDisarming
-- Landmine: SometimesNotTriggering
 - Slime: DeathOnContact
 - Bees: ImTheHiveNow (when player smaller than normal)
 - Thunder: YouWereTaller *(redirect on larger players nearby)*
