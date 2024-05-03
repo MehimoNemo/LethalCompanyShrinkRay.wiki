@@ -1,6 +1,6 @@
 There are currently two modifications coming with this mod: Shrinking & Enlarging. 
-Their effect varies and depends on the target. 
-The following insane objects can be modified: 
+Their effects vary and depend on the target. 
+The following ingane objects can be modified: 
 
 ## Player
 Shrinking a player affects their speed and jump height in a position way. On the other side shrunken players are heavier affected by the weight of held items, slowing them down quicker than normal sized players.
