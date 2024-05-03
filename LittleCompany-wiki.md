@@ -70,6 +70,7 @@ The effects of scaling enemies vary and depend on their species. There are three
 - Behaviour when smaller than the player
 - Behaviour when larger than the player
 - Shrunken to death
+
 The following list contains a description of each enemy among with their effects. 
 
 ### BaboonHawk
