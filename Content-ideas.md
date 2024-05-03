@@ -1,3 +1,6 @@
+# Community suggestions
+- Able to pocket held players, muffle their voice and make their view third person
+
 # Death shrink event ideas
 - SporeLizard: Drop his pearl as item, which has a high chance to explode when dropped (er even at spawn)
 - Masked: 50% chance to throw mask at shrinkray holder, making them immediately a masked.
