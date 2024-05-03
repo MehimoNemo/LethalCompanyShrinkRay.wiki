@@ -16,7 +16,7 @@ Scaling items affects their weight and scrap. Enlarging them increases weight an
 
 The effects for enlarging them get applied over time, as an attempt to minimize the strategy of enlarging them in front of the sell counter. A wireframe effect will show the expected outcome.
 
-_This feature can be disabled by setting [Sizing] ItemSizeStepChange to 0._
+_This feature can be disabled by setting `Sizing` ItemSizeStepChange to 0._
 
 ## Enemies
 The effects of scaling enemies vary and depend on their species. There are three possible effects taking place: 
@@ -25,6 +25,8 @@ The effects of scaling enemies vary and depend on their species. There are three
 - Shrunken to death
 
 The following list contains a description of each enemy among with their effects. 
+
+_Enemy scaling using the shrink ray can be disabled by setting `Sizing` EnemySizeStepChange to 0._
 
 ### BaboonHawk
 - **Smaller**: WIP
