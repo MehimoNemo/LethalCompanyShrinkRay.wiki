@@ -2,6 +2,8 @@
 ## Description
 A powerful, futuristic gun that offers the ability to modify the size of other players, objects and creatures! The company provides this tool for a tremendous price, that only the best assets can afford!
 
+The store price can be modified by the `General` ShrinkRayCost config option.
+
 ## Targeting
 [Preview from gyazo](https://i.gyazo.com/bba89dc02f70063a6a690a24a28dcdc9.gif)
 
