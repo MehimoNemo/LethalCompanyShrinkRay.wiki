@@ -5,7 +5,7 @@
 - Disable furniture interactions when below a configurable size ([#85](https://github.com/MehimoNemo/LethalCompanyShrinkRay/issues/85))
 - Adjust jetpack strength relative to player size ([#84](https://github.com/MehimoNemo/LethalCompanyShrinkRay/issues/84))
 
-# Death shrink event ideas
+# Death shrink event ideas -> [Thread](https://github.com/MehimoNemo/LethalCompanyShrinkRay/issues/90)
 - SporeLizard: Drop his pearl as item, which has a high chance to explode when dropped (er even at spawn)
 - Masked: 50% chance to throw mask at shrinkray holder, making them immediately a masked.
 - Earth worm: Drop loot & change direction back to starting point, scaling back to full size.
