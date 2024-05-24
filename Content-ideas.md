@@ -13,8 +13,8 @@
 - Giant: Alert "you get a strange feeling", wait 5s, then spawn 1.5 sized giant with increased speed, particles around, insanity damage and focus on you
 - GhostGirl: Disappear and re-appear at a random time or when leaving planet, first with a giggle sound, then after one second spawn at camera direction + distance of 3, instantly charging player
 - Snare Flea: spawns a cocoon, that hatches a hoarding bug after X seconds, which has the ability to spawn a tiny snare flea every minute
-- Nutcracker: WIP
-- Eyeless Dog: WIP
+- Nutcracker: no idea yet
+- Eyeless Dog: no idea yet
 
 # Enemy behaviour ideas (enemy larger than player)
 - Earth worm: LessTargeted
